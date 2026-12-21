@@ -1,0 +1,62 @@
+{
+  "id": "com.simoesctt.watchtower",
+  "name": "Watchtower",
+  "description": "Linux server health alerts in Mattermost: disk, memory, load and failed services via a signed webhook.",
+  "homepage_url": "https://github.com/SimoesCTT/watchtower-mattermost-plugin",
+  "support_url": "https://github.com/SimoesCTT/watchtower-mattermost-plugin/issues",
+  "icon_path": "assets/icon.svg",
+  "version": "0.1.0",
+  "min_server_version": "9.0.0",
+  "server": {
+    "executables": {
+      "linux-amd64": "server/plugin-linux-amd64",
+      "linux-arm64": "server/plugin-linux-arm64"
+    }
+  },
+  "settings_schema": {
+    "header": "Watchtower settings. Changes apply without restart.",
+    "footer": "By SimoesCTT. Support: amexsimoes@gmail.com",
+    "settings": [
+      {
+        "key": "WebhookSecret",
+        "display_name": "Webhook secret",
+        "type": "text",
+        "help_text": "Shared secret required in the X-Watchtower-Secret header. Webhook is disabled until set.",
+        "placeholder": "",
+        "default": ""
+      },
+      {
+        "key": "AlertChannelID",
+        "display_name": "Alert channel ID",
+        "type": "text",
+        "help_text": "Channel for health alerts (bot must be a member).",
+        "placeholder": "",
+        "default": ""
+      },
+      {
+        "key": "DiskThreshold",
+        "display_name": "Disk threshold %",
+        "type": "number",
+        "help_text": "Alert at or above this disk usage percent.",
+        "placeholder": "",
+        "default": 90
+      },
+      {
+        "key": "MemoryThreshold",
+        "display_name": "Memory threshold %",
+        "type": "number",
+        "help_text": "Alert at or above this memory usage percent.",
+        "placeholder": "",
+        "default": 90
+      },
+      {
+        "key": "LoadThreshold",
+        "display_name": "Load threshold",
+        "type": "number",
+        "help_text": "Alert when load1 per CPU (or raw load1 if cpu_count absent) reaches this.",
+        "placeholder": "",
+        "default": 8
+      }
+    ]
+  }
+}
