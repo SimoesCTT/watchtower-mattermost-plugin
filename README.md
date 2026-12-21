@@ -42,6 +42,15 @@ environment. The secret is never printed by the script.
 - `/watchtower test` — evaluate a synthetic unhealthy report in-channel.
 - `/watchtower help` — usage.
 
+## Original service
+
+Watchtower is the managed Linux monitoring service from
+[Simoes CTT Systems](https://www.facebook.com/profile.php?id=1563465390172845):
+[Watchtower — S$299/month per server](https://buy.stripe.com/cNi3co6aze4p7ZL1rlbbG06),
+starting with a fixed-price
+[Server Audit — S$499](https://buy.stripe.com/aFa3co0Qf3pL1BnfibbbG05).
+This plugin is the free in-chat alerting piece.
+
 ## Build from source
 
 ```
